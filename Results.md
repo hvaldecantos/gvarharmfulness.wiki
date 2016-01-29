@@ -36,3 +36,16 @@ The total time consumed for all projects was 00 04:25:55 (Days hh:mm:ss). We col
     9      sed master   sed 4091     126   51    20           10           14               23             0
     10    wget master   src 5863    2018  496   115           97           48              163             0
 
+### Headers description
+
+* **project:** project name, it is the name of the directory where the project is cloned.
+* **branch:** the branch name analysed.
+* **dir:** the name of the directory within the project directory that we take into consideration.
+* **age:** the age of the project in days, this is from the first to the last commit considered.
+* **commits:** the amount of commits. The whole project may have more commits, we are taken into consideration a branch, a directory (sometime is the root directory of the project), and only files ending in `*.h` or `*.c`
+* **bfs:** the amount of bug-fixes found in the commit history of the project.
+* **gvars:** the amount of global variables found in the commit history of the project.
+* **bfs_rel_gvar:** the amount of bug-fixes related to global variables, this is the number of commits where the word fix|issue|bug|bugfix was found in the commit message and in the commit patch was at least one global variable.
+* **gvars_rel_bf:** the amount of global variables related to bug-fixes. From the detected global variables, this number represent how many of them were involved in one or more bug-fix.
+* **gvars_bf_count:** the amount of bug-fixes commit where at least one global variable was found in the patch commit.
+* **gvars_removed:** global variables that were removed from the project in a bug-fix commit.
