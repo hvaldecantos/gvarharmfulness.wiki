@@ -24,3 +24,15 @@ config/env.yml
 
 The total time consumed for all projects was 00 04:25:55 (Days hh:mm:ss). We collected 1365 global variables were 565 of them were related to one or more bug-fixes.
 
+       project branch   dir  age commits  bfs gvars bfs_rel_gvar gvars_rel_bf   gvars_bf_count gvars_removed
+    1     cpio master   src 4215     150   52   105           15           22               26             0
+    2      dia master   app 6916    1532 1238    63           43           21               58             0
+    3    gedit master gedit 6482    3160 1095   159          150           92              423             1
+    4     grep master   src 6274     843  244    58           40           28               98             0
+    5     gtk+ master   gtk 6616   23530 7770   236           93          131              264             2
+    6     gzip master     . 8346     141   28   150           20           62              115             0
+    7     make master     . 9677    1469  342   126          111           80              290             0
+    8   screen master   src 3670     757  197   333           71           67              169             0
+    9      sed master   sed 4091     126   51    20           10           14               23             0
+    10    wget master   src 5863    2018  496   115           97           48              163             0
+
