@@ -49,3 +49,16 @@ The total time consumed for all projects was 00 04:25:55 (Days hh:mm:ss). We col
 * **gvars_rel_bf:** the amount of global variables related to bug-fixes. From the detected global variables, this number represent how many of them were involved in one or more bug-fix.
 * **gvars_bf_count:** the amount of bug-fixes commit where at least one global variable was found in the patch commit.
 * **gvars_removed:** global variables that were removed from the project in a bug-fix commit.
+
+### Result files
+
+These are to result files:
+
+|File name|Description|
+|--- |--- |
+| prefix_data_gvar.csv | This file contains the general results for all projects as shown above in the table|
+| prefix_projectname_gvar_def.csv | This file contains all the global variables definitions, i.e. the global variable name, file name, line number, SHA1, and bugcount|
+| prefix_projectname_gvar_bugs.txt | This file contains all the commit messages and commit patches for each global variable that were syntactically involved in a bugfix commit. Patches might be repeated because two global variables might be involved in a same bugfix commit|
+| prefix_projectname_gvar_selected.csv | This file contains the global variable name, file name, line number, commit SHA1, and amount of bugfixes the variable was involved|
+
+[Download result files](https://www.dropbox.com/s/jnthdhpohb2ey1a/gvar-results.20160127.tar.gz?dl=0).
