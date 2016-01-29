@@ -1,4 +1,4 @@
-## Execution 2016-01-27
+## Script execution 2016-01-27
 
 The script `data_collector.rb` was executed on 2016-01-27 with the following configuration files:
 
