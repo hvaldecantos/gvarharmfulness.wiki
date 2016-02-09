@@ -61,4 +61,8 @@ These are to result files:
 | prefix_projectname_gvar_bugs.txt | This file contains all the commit messages and commit patches for each global variable that were syntactically involved in a bugfix commit. Patches might be repeated because two global variables might be involved in a same bugfix commit|
 | prefix_projectname_gvar_selected.csv | This file contains the global variable name, file name, line number, commit SHA1, and amount of bugfixes the variable was involved|
 
-[Download result files](https://www.dropbox.com/s/jnthdhpohb2ey1a/gvar-results.20160127.tar.gz?dl=0).
+[Download result files 20160127](https://www.dropbox.com/s/jnthdhpohb2ey1a/gvar-results.20160127.tar.gz?dl=0).
+
+***
+
+[Download result files 20160207](https://www.dropbox.com/s/x69z1owht6jmq8y/gvar-results.20160207.tar.gz?dl=0).
