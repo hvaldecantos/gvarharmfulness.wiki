@@ -62,7 +62,7 @@ These are to result files:
 | prefix_projectname_gvar_selected.csv | This file contains the global variable name, file name, line number, commit SHA1, and amount of bugfixes the variable was involved|
 
 [Download result files 20160127](https://www.dropbox.com/s/jnthdhpohb2ey1a/gvar-results.20160127.tar.gz?dl=0).
-
 ***
-
 [Download result files 20160207](https://www.dropbox.com/s/x69z1owht6jmq8y/gvar-results.20160207.tar.gz?dl=0).
+***
+[Download result files 20160212](https://www.dropbox.com/s/7h8tcqapm6zzevn/gvar-results.20160212.tar.gz?dl=0).
