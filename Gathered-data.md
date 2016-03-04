@@ -48,7 +48,7 @@ The total time consumed for all projects was 00 04:25:55 (Days hh:mm:ss). We col
 * **bfs_rel_gvar:** the amount of bug-fixes related to global variables, this is the number of commits where the word fix|issue|bug|bugfix was found in the commit message and in the commit patch was at least one global variable.
 * **gvars_rel_bf:** the amount of global variables related to bug-fixes. From the detected global variables, this number represent how many of them were involved in one or more bug-fix.
 * **gvars_bf_count:** the amount of bug-fixes commit where at least one global variable was found in the patch commit.
-* **gvars_removed:** global variables that were removed from the project in a bug-fix commit.
+* **gvars_removed:** global variables that were removed (or renamed) from the project in a bug-fix commit.
 
 ### Result files
 
