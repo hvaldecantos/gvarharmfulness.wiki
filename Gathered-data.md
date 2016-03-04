@@ -68,3 +68,17 @@ These are to result files:
 [Download result files 20160212](https://www.dropbox.com/s/7h8tcqapm6zzevn/gvar-results.20160212.tar.gz?dl=0).
 ***
 [Download result files 20160216](https://www.dropbox.com/s/bmo673thtmsuq6q/gvar-results.20160216.tar.gz?dl=0).
+***
+[Download result files 20160228](https://www.dropbox.com/s/cqraqmy9h88ao98/gvar-results.20160228.tar.gz?dl=0).
+
+       project branch   dir  age commits  bfs gvars bfs_rel_gvar gvars_rel_bf   gvars_bf_count gvars_removed
+    1     cpio master   src 4215     146   48   104           14           23               26             4
+    2      dia master   app 6916    1373  495    63           46           24               63             5
+    3    gedit master gedit 6482    2084  537   173           63           77              225            24
+    4     grep master   src 6274     710  204    61           46           31              107             7
+    5     gtk+ master   gtk 6616   20224 4851   377          802          123              987            26
+    6     gzip master     . 8323     119   28   147           18           38               84             2
+    7     make master     . 9677    1386  335   185          158          123              522            11
+    8   screen master   src 3670     729  194   340           73           70              171             2
+    9      sed master   sed 4091     126   42    20           10           14               23             0
+    10    wget master   src 5863    1900  476    82           98           33              142            10
