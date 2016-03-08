@@ -85,3 +85,5 @@ These are to result files:
 
 ***
 [Download result files 20160305](https://www.dropbox.com/s/ui0dmy0kad5hk58/gvar-results.20160305.tar.gz?dl=0).
+
+Note: gtk+ project has been removed and gnome-calendar has been added.
